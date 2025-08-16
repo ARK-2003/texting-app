@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-chat-app/static/css/main.c2c449da.css",
+    "main.js": "/react-chat-app/static/js/main.12cfb8a9.js",
+    "index.html": "/react-chat-app/index.html",
+    "main.c2c449da.css.map": "/react-chat-app/static/css/main.c2c449da.css.map",
+    "main.12cfb8a9.js.map": "/react-chat-app/static/js/main.12cfb8a9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c2c449da.css",
+    "static/js/main.12cfb8a9.js"
+  ]
+}
